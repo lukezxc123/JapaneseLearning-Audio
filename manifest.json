@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "defaultPackId": "tokyo-college-girl",
+  "sfx": {
+    "stampKakegoe": "/audio/sfx/iyoo.mp3"
+  },
+  "packs": [
+    {
+      "id": "fumifumi-normal",
+      "engine": "aivis",
+      "displayName": "fumifumi（標準・AivisSpeech）",
+      "speakerName": "fumifumi",
+      "styleName": "ノーマル",
+      "styleId": 606865152,
+      "gender": "male",
+      "format": "mp3",
+      "baseUrl": "https://lukezxc123.github.io/JapaneseLearning-Audio/aivis/fumifumi-normal",
+      "credit": "Voice: fumifumi (AivisSpeech)",
+      "generatedAt": "2026-12-11T10:29:47.207Z",
+      "clipCount": 2563,
+      "normalizedLufs": -16
+    },
+    {
+      "id": "kanon-normal",
+      "engine": "aivis",
+      "displayName": "花音（標準・AivisSpeech）",
+      "speakerName": "花音",
+      "styleName": "ノーマル",
+      "styleId": 1325133120,
+      "gender": "female",
+      "format": "mp3",
+      "baseUrl": "https://lukezxc123.github.io/JapaneseLearning-Audio/aivis/kanon-normal",
+      "credit": "Voice: 花音 (AivisSpeech)",
+      "generatedAt": "2026-12-11T10:40:29.851Z",
+      "clipCount": 2563,
+      "normalizedLufs": -16
+    },
+    {
+      "id": "tokyo-college-girl",
+      "engine": "google",
+      "displayName": "東京女大生（標準・Gemini TTS）",
+      "speakerName": "東京女大生",
+      "styleName": "標準",
+      "voiceId": "voice_oji9srrmfknr",
+      "gender": "female",
+      "format": "mp3",
+      "baseUrl": "https://lukezxc123.github.io/JapaneseLearning-Audio/google/tokyo-college-girl",
+      "credit": "Voice: 東京女大生 (Google Gemini 3.8 Flash TTS)",
+      "generatedAt": "2026-12-11T10:32:13.775Z",
+      "clipCount": 2563,
+      "normalizedLufs": -16
+    },
+    {
+      "id": "tokyo-office-man",
+      "engine": "google",
+      "displayName": "東京上班族男（標準・Gemini TTS）",
+      "speakerName": "東京上班族男",
+      "styleName": "標準",
+      "voiceId": "voice_3zk485rou8ja",
+      "gender": "male",
+      "format": "mp3",
+      "baseUrl": "https://lukezxc123.github.io/JapaneseLearning-Audio/google/tokyo-office-man",
+      "credit": "Voice: 東京上班族男 (Google Gemini 3.8 Flash TTS)",
+      "generatedAt": "2026-12-11T10:33:00.706Z",
+      "clipCount": 2563,
+      "normalizedLufs": -16
+    },
+    {
+      "id": "tokyo-office-woman",
+      "engine": "google",
+      "displayName": "東京上班族女（標準・Gemini TTS）",
+      "speakerName": "東京上班族女",
+      "styleName": "標準",
+      "voiceId": "voice_7ur4riyk18kw",
+      "gender": "female",
+      "format": "mp3",
+      "baseUrl": "https://lukezxc123.github.io/JapaneseLearning-Audio/google/tokyo-office-woman",
+      "credit": "Voice: 東京上班族女 (Google Gemini 3.8 Flash TTS)",
+      "generatedAt": "2026-12-11T10:33:53.365Z",
+      "clipCount": 2563,
+      "normalizedLufs": -16
+    }
+  ]
+}
